@@ -221,11 +221,36 @@ h2 {
   align-items: center;
   display: flex;
   justify-content: space-evenly;
+  color: black;
 }
 #contact form {
   display: flex;
   flex-direction: column;
   width: 70vh;
+}
+form input {
+  color: black;
+  font-size: 18px;
+  border-radius: 5px;
+}
+form label {
+  padding-bottom: 10px;
+}
+form button {
+  font-size: 30px;
+  background-color: transparent;
+  border: 2px solid #24d29b;
+  margin: 10px 0px;
+  color: #24d29b;
+  position: relative;
+  box-shadow: #9dacc4 3px 3px 0px;
+}
+form button:hover {
+  color: black;
+  background-color: white;
+  border: 2px solid transparent;
+  box-shadow: 3px 3px 0px #24d29b;
+  transform: translate(-3px, -3px);
 }
 .form_class {
   height: 40px;
@@ -238,6 +263,9 @@ h2 {
   font-family: "pixelify sans", sans-serif;
   font-size: 40px;
   margin-bottom: -20px;
+}
+.cta span {
+  color: #24d29b;
 }
 .contact_form {
   display: flex;
